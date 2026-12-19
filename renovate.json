@@ -4,6 +4,9 @@
   "timezone": "Europe/Sofia",
   "semanticCommits": "enabled",
   "prHourlyLimit": 0,
+  "automerge": true,
+  "automergeType": "pr",
+  "platformAutomerge": false,
   "packageRules": [
     {
       "description": "Stay on Ubuntu LTS releases (YY.04 in even years: 22.04, 24.04, 26.04, ...) and skip interim releases",
